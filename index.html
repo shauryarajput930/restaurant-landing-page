@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grill Master BBQ</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">Grill Master <span class="yellow-text">BBQ</span></div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="">Home</a></li>
+                <li><a href="#promotions">Promotions</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#bbq-party">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <section class="hero">
+        <div class="video-container">
+            <video autoplay muted loop class="video-background">
+                <source src="./assets/151773-801433081.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <h1>Grill Master <span class="yellow-text">BBQ</span></h1>
+            <p class="subheading">Experience the Ultimate Grilling Adventure</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+    </section>
+    
+    <section id="promotions">
+        <div class="container">
+            <div class="promotion">
+                <div class="promotion-img">
+                    <img src="./assets/1.jpg" alt="Grilled Skewers">
+                    <div class="discount-badge">
+                        <span>25%</span>
+                        <span>OFF</span>
+                    </div>
+                </div>
+
+                <div class="promotion-content">
+                    <h2 class="heading">Grilled <span class="yellow-text">Skewers</span></h2>
+                    <p class="subheading">Hot and Delicious</p>
+                    <p>Savor our signature grilled skewers, marinated in our special blend of spices and grilled to perfection. Each skewer is hand-crafted by our master chefs using only the finest ingredients.</p>
+                    <a href="#menu" class="btn">Order Now</a>
+                </div>
+            </div>
+            
+            <div class="voucher">
+                <h2 class="heading">Gift <span class="yellow-text">Voucher</span></h2>
+                <h3 class="subheading yellow-text">30% OFF</h3>
+                <p>Share the gift of exceptional BBQ with your loved ones.</p>
+                <div class="voucher-code">65656</div>
+                <p>*Valid for three months from purchase date</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="bbq-party" class="bbq-party">
+        <div class="video-container">
+            <video autoplay muted loop class="video-background">
+                <source src="./assets/cooking.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="bbq-party-content">
+            <h2 class="heading"><span class="yellow-text">BBQ</span> Party</h2>
+            <p class="subheading">Hot and Delicious</p>
+            <p>Host your next event with us and enjoy an unforgettable BBQ experience. We offer catering services for birthdays, corporate events, weddings, and more. Our team will handle everything from setup to cleanup.</p>
+            <a href="#contact" class="btn">Book Now</a>
+        </div>
+    </section>
+    
+    <section id="menu" class="menu-section">
+        <div class="video-container">
+            <video autoplay muted loop class="video-background">
+                <source src="assets/115006-703067641.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="container">
+            <h2 class="heading">Discover <span class="yellow-text">Our Menu</span></h2>
+            <p class="subheading">Meat and Fish</p>
+            
+            <div class="menu-categories">
+                <div class="menu-category">
+                    <div class="menu-img">
+                        <img src="assets/3.jpg" alt="Meat and Vegetables">
+                    </div>
+                    <h3>Meat and Vegetables</h3>
+                    <p>A perfect combination of grilled meat and fresh seasonal vegetables.</p>
+                    <div class="price">₹299</div>
+                </div>
+                
+                <div class="menu-category">
+                    <div class="menu-img">
+                        <img src="assets/2.jpg" alt="Grilled Chicken">
+                    </div>
+                    <h3>Grilled Chicken</h3>
+                    <p>Juicy chicken marinated overnight and slow-grilled to perfection.</p>
+                    <div class="price">₹349</div>
+                </div>
+                
+                <div class="menu-category">
+                    <div class="menu-img">
+                        <img src="assets/4.jpg" alt="Beef Steak">
+                    </div>
+                    <h3>Beef Steak</h3>
+                    <p>Premium cut beef steak cooked to your preferred doneness.</p>
+                    <div class="price">₹399</div>
+                </div>
+            </div>
+            
+            <a href="#fullMenuModal" class="btn" style="margin-top: 40px;" id="viewFullMenuBtn">View Full Menu</a>
+        </div>
+    </section>
+
+    <!-- Full Menu Modal -->
+    <div id="fullMenuModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="heading">Full <span class="yellow-text">Menu</span></h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            
+            <div class="full-menu-grid">
+                <div class="menu-item" onclick="openProductDetail(1, 'Meat and Vegetables', '₹299', 'assets/3.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/3.jpg" alt="Meat and Vegetables">
+                    </div>
+                    <h3>Meat and Vegetables</h3>
+                    <p>A perfect combination of grilled meat and fresh seasonal vegetables.</p>
+                    <div class="menu-item-price" data-usd="15">₹299</div>
+                </div>
+                
+                <div class="menu-item" onclick="openProductDetail(2, 'Grilled Chicken', '₹349', 'assets/2.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/2.jpg" alt="Grilled Chicken">
+                    </div>
+                    <h3>Grilled Chicken</h3>
+                    <p>Juicy chicken marinated overnight and slow-grilled to perfection.</p>
+                    <div class="menu-item-price" data-usd="20">₹349</div>
+                </div>
+                
+                <div class="menu-item" onclick="openProductDetail(3, 'Beef Steak', '₹399', 'assets/4.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/4.jpg" alt="Beef Steak">
+                    </div>
+                    <h3>Beef Steak</h3>
+                    <p>Premium cut beef steak cooked to your preferred doneness.</p>
+                    <div class="menu-item-price" data-usd="25">₹399</div>
+                </div>
+
+                <div class="menu-item" onclick="openProductDetail(4, 'Grilled Fish', '₹349', 'assets/1.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/1.jpg" alt="Grilled Fish">
+                    </div>
+                    <h3>Grilled Fish</h3>
+                    <p>Fresh catch of the day grilled with herbs and lemon butter sauce.</p>
+                    <div class="menu-item-price" data-usd="22">₹349</div>
+                </div>
+
+                <div class="menu-item" onclick="openProductDetail(5, 'BBQ Ribs', '₹449', 'assets/3.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/3.jpg" alt="BBQ Ribs">
+                    </div>
+                    <h3>BBQ Ribs</h3>
+                    <p>Tender ribs smoked for hours in our signature BBQ sauce.</p>
+                    <div class="menu-item-price" data-usd="28">₹449</div>
+                </div>
+
+                <div class="menu-item" onclick="openProductDetail(6, 'Mixed Grill Platter', '₹499', 'assets/2.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/2.jpg" alt="Mixed Grill Platter">
+                    </div>
+                    <h3>Mixed Grill Platter</h3>
+                    <p>A delightful assortment of chicken, beef, fish, and lamb.</p>
+                    <div class="menu-item-price" data-usd="35">₹499</div>
+                </div>
+
+                <div class="menu-item" onclick="openProductDetail(7, 'Lamb Skewers', '₹449', 'assets/4.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/4.jpg" alt="Lamb Skewers">
+                    </div>
+                    <h3>Lamb Skewers</h3>
+                    <p>Tender lamb marinated in exotic spices and charcoal grilled.</p>
+                    <div class="menu-item-price" data-usd="30">₹449</div>
+                </div>
+
+                <div class="menu-item" onclick="openProductDetail(8, 'Shrimp Skewers', '₹399', 'assets/1.jpg')">
+                    <div class="menu-item-img">
+                        <img src="assets/1.jpg" alt="Shrimp Skewers">
+                    </div>
+                    <h3>Shrimp Skewers</h3>
+                    <p>Fresh shrimp grilled with garlic butter and herbs.</p>
+                    <div class="menu-item-price" data-usd="26">₹399</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productDetailModal" class="product-modal">
+        <div class="product-modal-content">
+            <button class="close-product-modal">&times;</button>
+            
+            <div class="product-detail-container">
+                <div class="product-detail-img">
+                    <img id="productDetailImg" src="" alt="Product">
+                </div>
+                
+                <div class="product-detail-info">
+                    <h2 id="productDetailName"></h2>
+                    <div class="product-detail-price" id="productDetailPrice"></div>
+                    
+                    <div class="product-description">
+                        <h3>Description</h3>
+                        <p id="productDetailDescription"></p>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="btn buy-btn" onclick="addToCart()">Buy Now</button>
+                    </div>
+                    
+                    <div class="product-reviews">
+                        <h3>Customer Reviews</h3>
+                        <div class="reviews-container" id="reviewsContainer">
+                            <div class="review">
+                                <div class="review-header">
+                                    <span class="reviewer-name">Raj Kumar</span>
+                                    <span class="review-rating">⭐⭐⭐⭐⭐</span>
+                                </div>
+                                <p class="review-text">Absolutely delicious! The meat was perfectly grilled and seasoned.</p>
+                            </div>
+                            <div class="review">
+                                <div class="review-header">
+                                    <span class="reviewer-name">Priya Singh</span>
+                                    <span class="review-rating">⭐⭐⭐⭐</span>
+                                </div>
+                                <p class="review-text">Great value for money. Highly recommended!</p>
+                            </div>
+                            <div class="review">
+                                <div class="review-header">
+                                    <span class="reviewer-name">Amit Patel</span>
+                                    <span class="review-rating">⭐⭐⭐⭐⭐</span>
+                                </div>
+                                <p class="review-text">Best BBQ in town! Will definitely order again.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="add-review">
+                            <h4>Add Your Review</h4>
+                            <textarea id="reviewText" placeholder="Share your experience..." rows="3"></textarea>
+                            <button class="btn" onclick="submitReview()">Submit Review</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <section id="weekend-event">
+        <div class="container">
+            <div class="weekend-event">
+                <div class="event-img">
+                    <img src="./assets/event.jpg" alt="BBQ Weekend Event">
+                </div>
+                <div class="event-content">
+                    <h2 class="heading"><span class="yellow-text">BBQ</span> Weekend</h2>
+                    <p class="subheading">Music / Food / Beer / Dance</p>
+                    <p>Join us for our special BBQ Weekend event featuring live music, exceptional food, craft beers, and a lively atmosphere. It's the perfect way to unwind and enjoy the weekend with friends and family.</p>
+                    <div class="event-date">
+                        <span class="month"></span>
+                        <span class="day"></span>
+                    </div>
+                    <a href="#contact" class="btn">Book Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="video-container">
+            <video autoplay muted loop class="video-background">
+                <source src="./assets/27678-365460609.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+    
+    
+    <section id="contact">
+        <div class="container">
+            <div class="contact">
+                <div class="address">
+                    <h2 class="heading">Address <span class="yellow-text">and Hours</span></h2>
+                    <p>650 S Hope Street, Los Angeles, CA 90071</p>
+                    
+                    <div class="hours">
+                        <h3>Opening Hours:</h3>
+                        <ul>
+                            <li><strong>Monday-Friday:</strong> 11:00 AM - 10:00 PM</li>
+                            <li><strong>Saturday:</strong> 12:00 PM - 11:00 PM</li>
+                            <li><strong>Sunday:</strong> 12:00 PM - 9:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="reservation">
+                    <h2 class="heading">Book <span class="yellow-text">Your Table</span></h2>
+                    <p class="subheading">Reservation</p>
+                    
+                    <form id="reservation-form" action="#" method="post">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6+">6+</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn">Book Now</button>
+                    </form>
+                    
+                    <div class="call-us">
+                        <div class="call-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>(213) 555-1234</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Grill Master BBQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set event date (next Saturday)
+        const today = new Date();
+        const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+        
+        // Find next Saturday
+        let nextSaturday = new Date(today);
+        nextSaturday.setDate(today.getDate() + (6 - today.getDay() + 7) % 7);
+        
+        document.querySelector('.month').textContent = monthNames[nextSaturday.getMonth()];
+        document.querySelector('.day').textContent = nextSaturday.getDate();
+
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('reservation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your reservation! We will contact you shortly to confirm.');
+            this.reset();
+        });
+
+        // ===== FULL MENU MODAL FUNCTIONALITY =====
+        const modal = document.getElementById('fullMenuModal');
+        const viewFullMenuBtn = document.getElementById('viewFullMenuBtn');
+        const closeBtn = document.querySelector('.close-modal');
+        const currencyBtns = document.querySelectorAll('.currency-btn');
+        let currentCurrency = 'INR';
+        const exchangeRate = 83; // 1 USD = 83 INR (approximate)
+
+        // Open modal
+        viewFullMenuBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Close modal with close button
+        closeBtn.addEventListener('click', function() {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Currency conversion
+        currencyBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                currencyBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                currentCurrency = this.dataset.currency;
+                updatePrices();
+            });
+        });
+
+        function updatePrices() {
+            const priceElements = document.querySelectorAll('.menu-item-price');
+            
+            priceElements.forEach(priceEl => {
+                const usdPrice = parseFloat(priceEl.dataset.usd);
+                
+                if (currentCurrency === 'USD') {
+                    priceEl.textContent = '$' + usdPrice;
+                } else if (currentCurrency === 'INR') {
+                    const inrPrice = Math.round(usdPrice * exchangeRate);
+                    priceEl.textContent = '₹' + inrPrice;
+                }
+            });
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // ===== PRODUCT DETAIL MODAL FUNCTIONALITY =====
+        const productDetailModal = document.getElementById('productDetailModal');
+        const closeProductBtn = document.querySelector('.close-product-modal');
+
+        // Product details database
+        const productDetails = {
+            1: {
+                name: 'Meat and Vegetables',
+                price: '₹299',
+                img: 'assets/3.jpg',
+                description: 'A perfect combination of grilled meat and fresh seasonal vegetables. Our expert chefs carefully select premium quality meat and seasonal vegetables, then marinate them in a special blend of spices for hours. Grilled to perfection over charcoal to bring out the smoky flavors and charred edges that make this dish special. Served warm with a side of our signature BBQ sauce.'
+            },
+            2: {
+                name: 'Grilled Chicken',
+                price: '₹349',
+                img: 'assets/2.jpg',
+                description: 'Juicy chicken marinated overnight and slow-grilled to perfection. We use free-range chicken that is hand-marinated in our secret blend of 15+ spices including garlic, ginger, and aromatic herbs. Each piece is grilled slowly over indirect heat to ensure tenderness and maximum flavor absorption. The result is succulent chicken with a perfect smoky crust.'
+            },
+            3: {
+                name: 'Beef Steak',
+                price: '₹399',
+                img: 'assets/4.jpg',
+                description: 'Premium cut beef steak cooked to your preferred doneness. We source the finest beef cuts from trusted suppliers. Each steak is generously seasoned with sea salt and cracked pepper, then grilled on a high-heat charcoal grill for the perfect crust while maintaining the juicy interior. A true BBQ classic!'
+            },
+            4: {
+                name: 'Grilled Fish',
+                price: '₹349',
+                img: 'assets/1.jpg',
+                description: 'Fresh catch of the day grilled with herbs and lemon butter sauce. Our fish is procured fresh from local suppliers and grilled delicately to maintain its natural flavors. The lemon butter sauce is made with real butter, fresh lemon juice, and herbs de Provence. A light yet satisfying option for seafood lovers.'
+            },
+            5: {
+                name: 'BBQ Ribs',
+                price: '₹449',
+                img: 'assets/3.jpg',
+                description: 'Tender ribs smoked for hours in our signature BBQ sauce. We use a dry rub made with brown sugar, paprika, and spices, then smoke the ribs low and slow for 6+ hours until they reach fall-off-the-bone tenderness. Finished with our house-made BBQ sauce for the ultimate flavor experience.'
+            },
+            6: {
+                name: 'Mixed Grill Platter',
+                price: '₹499',
+                img: 'assets/2.jpg',
+                description: 'A delightful assortment of chicken, beef, fish, and lamb. Perfect for those who want to experience variety! This platter includes carefully selected portions of our most popular items, grilled to perfection using traditional charcoal methods. Great for sharing or for those with adventurous palates.'
+            },
+            7: {
+                name: 'Lamb Skewers',
+                price: '₹449',
+                img: 'assets/4.jpg',
+                description: 'Tender lamb marinated in exotic spices and charcoal grilled. We use premium lamb cuts, marinated for 24 hours in a blend featuring yogurt, cumin, coriander, and aromatic spices. Grilled on traditional metal skewers over hardwood charcoal. Each bite delivers tender meat with an irresistible charred exterior.'
+            },
+            8: {
+                name: 'Shrimp Skewers',
+                price: '₹399',
+                img: 'assets/1.jpg',
+                description: 'Fresh shrimp grilled with garlic butter and herbs. Premium-grade shrimp marinated briefly in a zesty blend of garlic, olive oil, and fresh herbs. Threaded onto skewers and grilled quickly to seal in the juices while maintaining the tender texture. Finished with a light garlic butter drizzle.'
+            }
+        };
+
+        function openProductDetail(productId, name, price, img) {
+            const product = productDetails[productId];
+            
+            document.getElementById('productDetailName').textContent = product.name;
+            document.getElementById('productDetailPrice').textContent = product.price;
+            document.getElementById('productDetailImg').src = product.img;
+            document.getElementById('productDetailDescription').textContent = product.description;
+            
+            // Store current product for cart
+            window.currentProduct = { id: productId, name: product.name, price: product.price };
+            
+            productDetailModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProductDetail() {
+            productDetailModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        closeProductBtn.addEventListener('click', closeProductDetail);
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target === productDetailModal) {
+                closeProductDetail();
+            }
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && productDetailModal.classList.contains('active')) {
+                closeProductDetail();
+            }
+        });
+
+        function addToCart() {
+            const product = window.currentProduct;
+            alert(`✅ ${product.name} (${product.price}) added to cart!\n\nThank you for your order!`);
+        }
+
+        function submitReview() {
+            const reviewText = document.getElementById('reviewText').value.trim();
+            
+            if (reviewText === '') {
+                alert('Please write a review before submitting.');
+                return;
+            }
+            
+            // Create new review element
+            const newReview = document.createElement('div');
+            newReview.className = 'review';
+            newReview.innerHTML = `
+                <div class="review-header">
+                    <span class="reviewer-name">You</span>
+                    <span class="review-rating">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">${reviewText}</p>
+            `;
+            
+            // Add to reviews container
+            const reviewsContainer = document.getElementById('reviewsContainer');
+            reviewsContainer.insertBefore(newReview, reviewsContainer.firstChild);
+            
+            // Clear textarea
+            document.getElementById('reviewText').value = '';
+            
+            alert('Thank you for your review!');
+        }
+    </script>
+</body>
+</html>
